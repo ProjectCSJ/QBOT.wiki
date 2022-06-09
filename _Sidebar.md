@@ -1,1 +1,3 @@
-Powered by 音羽みのり☄#1227 feat. Pierre#9505 from ProjectCSJ
+* [Home](https://github.com/ProjectCSJ/QBOT/wiki)
+* [How to ...](https://github.com/ProjectCSJ/QBOT/wiki/How-to...)
+> * [Using this bot](https://github.com/ProjectCSJ/QBOT/wiki/How-to-using-this-bot)
