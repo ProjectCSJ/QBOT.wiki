@@ -1,2 +1,22 @@
-Here's all of commands this bot can using  
+Here's all of commands this bot can using.  
 ![image](https://user-images.githubusercontent.com/34113239/172933230-48929629-3e9a-4c50-bc80-4896e65e7ef4.png)
+#### Utils
+* ping: Reply "Pong!" and get the bot's delay.  
+![image](https://user-images.githubusercontent.com/34113239/172933474-baccaeb9-0b6e-475c-8ae2-1dcb533db041.png)
+#### Controller
+* start: Start a queue in current guild's **stage** channel.  
+It require a option call "stage channel".  
+This option's type is channel.  
+![image](https://user-images.githubusercontent.com/34113239/172934137-bfa778d4-438c-420d-84ce-216ec607deb3.png)  
+If U try to using a channel which not a stage channel will get a error message.  
+![image](https://user-images.githubusercontent.com/34113239/172934228-0ce392ca-99a0-4c21-87ef-112201ce04c7.png)
+* stop: Stop the queue in current guild  
+![image](https://user-images.githubusercontent.com/34113239/172934592-bc63cf02-f02e-4dc2-a8b9-2bfcf3e6a236.png)
+* swap: Swap your order in the queue with other member who is in the queue.  
+It require a option call "target".  
+This option's type is member.  
+![image](https://user-images.githubusercontent.com/34113239/172935044-cd142c6e-3368-4ead-b632-b0a4b86c40bd.png)
+Swap yourself
+![image](https://user-images.githubusercontent.com/34113239/172935953-68957ec8-dea8-4947-9fa2-b46b6bb7cd14.png)
+
+#### Owner only
