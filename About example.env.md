@@ -1,6 +1,6 @@
 ```env
 ClientId=ClientId
-COPYRIGHT=Powered by 幽霊Ｓ☄ feat. Pierre
+COPYRIGHT=Powered by 音羽みのり☄#1227 feat. Pierre#9505
 QueueName=QueueName
 SiteURL=https://projectcsj.github.io
 TOKEN=TOKEN
