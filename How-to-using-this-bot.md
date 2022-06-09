@@ -15,8 +15,8 @@ If U try to using a channel which not a stage channel will get a error message.
 * swap: Swap your order in the queue with other member who is in the queue.  
 It require a option call "target".  
 This option's type is member.  
-![image](https://user-images.githubusercontent.com/34113239/172935044-cd142c6e-3368-4ead-b632-b0a4b86c40bd.png)
-Swap yourself
-![image](https://user-images.githubusercontent.com/34113239/172935953-68957ec8-dea8-4947-9fa2-b46b6bb7cd14.png)
-
+![image](https://user-images.githubusercontent.com/34113239/172935044-cd142c6e-3368-4ead-b632-b0a4b86c40bd.png)  
+If try to swap yourself will get this message.  
+![image](https://user-images.githubusercontent.com/34113239/172935953-68957ec8-dea8-4947-9fa2-b46b6bb7cd14.png)  
+If try to swap with someone who not in the queue will get this message.
 #### Owner only
