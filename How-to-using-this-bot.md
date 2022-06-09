@@ -1,4 +1,4 @@
-Here's all of commands this bot can using.  
+#### Here's all of commands this bot can using.  
 ![image](https://user-images.githubusercontent.com/34113239/172933230-48929629-3e9a-4c50-bc80-4896e65e7ef4.png)
 #### Utils
 * ping: Reply "Pong!" and get the bot's delay.  
@@ -8,7 +8,7 @@ Here's all of commands this bot can using.
 It require a option call "stage channel".  
 This option's type is channel.  
 ![image](https://user-images.githubusercontent.com/34113239/172934137-bfa778d4-438c-420d-84ce-216ec607deb3.png)  
-If U try to using a channel which not a stage channel will get a error message.  
+If you try to using a channel which not a stage channel will get a error message.  
 ![image](https://user-images.githubusercontent.com/34113239/172934228-0ce392ca-99a0-4c21-87ef-112201ce04c7.png)
 * stop: Stop the queue in current guild  
 ![image](https://user-images.githubusercontent.com/34113239/172934592-bc63cf02-f02e-4dc2-a8b9-2bfcf3e6a236.png)
@@ -19,4 +19,27 @@ This option's type is member.
 If try to swap yourself will get this message.  
 ![image](https://user-images.githubusercontent.com/34113239/172935953-68957ec8-dea8-4947-9fa2-b46b6bb7cd14.png)  
 If try to swap with someone who not in the queue will get this message.
-#### Owner only
+
+#### <span style="color:red">Owner only</span>
+* shutdown: Shut the bot down,,,  
+Image here  
+<span style="color:red">Only bot's author can use it.</span>  
+<span style="color:red">**It's very important!!!**</span>
+
+#### Add yourself to queue
+**Please make sure you <span style="color:red">already</span> in the stage channel**  
+Just mention the bot in the channel which trigger `start` command.  
+Image here  
+If you try to mention in other channel will get this message.  
+Image here  
+If you already in the queue will get this message.  
+Image here  
+
+#### How swap system do
+Docs coming soon
+
+#### How to switch to next one
+Docs coming soon
+
+#### How to leave the queue
+Docs coming soon
