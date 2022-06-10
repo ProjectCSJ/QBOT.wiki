@@ -35,11 +35,26 @@ Image here
 If you already in the queue will get this message.  
 Image here  
 
+#### What will happened when is your turn
+Docs coming soon
 #### How swap system do
-Docs coming soon
-
+Swap system have two part,`swap command` and `confirm interaction`.  
+When you using swap command, system will send a direct message to someone you ask.  
+Picture Here  
+And than him/her will make a confirm interaction.  
+When get yes, bot will reply you on direct message like this.  
+Picture Here  
+Then system will swap your order.  
+Picture Here    
+When get no, bot will reply you on direct message like this.  
+Picture Here  
 #### How to switch to next one
-Docs coming soon
-
+When you finish your singing just press `Next one button` in queue list thread.  
+Picture Here  
+Then system will set your place into audience.
 #### How to leave the queue
-Docs coming soon
+If you wanna leave the queue the most important is not your turn.  
+When is your turn... Sorry but you must sing.  
+If not your turn you can use `Remove From Queue button`,  
+Picture Here  
+Then system will remove your order in queue.
