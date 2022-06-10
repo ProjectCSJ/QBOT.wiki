@@ -9,7 +9,11 @@ It require a option call "stage channel".
 This option's type is channel.  
 ![image](https://user-images.githubusercontent.com/34113239/172934137-bfa778d4-438c-420d-84ce-216ec607deb3.png)  
 If you try to using a channel which not a stage channel will get a error message.  
-![image](https://user-images.githubusercontent.com/34113239/172934228-0ce392ca-99a0-4c21-87ef-112201ce04c7.png)
+![image](https://user-images.githubusercontent.com/34113239/172934228-0ce392ca-99a0-4c21-87ef-112201ce04c7.png)  
+When command execute success will get this message  
+![image](https://user-images.githubusercontent.com/34113239/173025453-6be1919f-f61e-4087-a2c5-e6a1b7fcfe47.png)  
+It will creat a new thread in current channel.  
+![image](https://user-images.githubusercontent.com/34113239/173025702-4f982444-c0d7-4558-9420-4327582c5d44.png)  
 * stop: Stop the queue in current guild  
 ![image](https://user-images.githubusercontent.com/34113239/172934592-bc63cf02-f02e-4dc2-a8b9-2bfcf3e6a236.png)
 * swap: Swap your order in the queue with other member who is in the queue.  
@@ -18,7 +22,9 @@ This option's type is member.
 ![image](https://user-images.githubusercontent.com/34113239/172935044-cd142c6e-3368-4ead-b632-b0a4b86c40bd.png)  
 If try to swap yourself will get this message.  
 ![image](https://user-images.githubusercontent.com/34113239/172935953-68957ec8-dea8-4947-9fa2-b46b6bb7cd14.png)  
-If try to swap with someone who not in the queue will get this message.
+If try to swap with someone who is singing will get this message.  
+![image](https://user-images.githubusercontent.com/34113239/173028480-5d681a3e-2109-4801-b6e9-71bd567bac88.png)  
+If try to swap with someone who not in the queue will get this message.  
 
 #### <span style="color:red">Owner only</span>
 * shutdown: Shut the bot down,,,  
