@@ -28,18 +28,19 @@ If try to swap with someone who not in the queue will get this message.
 WHen your command execute success will got this message.  
 ![image](https://user-images.githubusercontent.com/34113239/173179388-6c08aafb-ef4a-494a-a590-15f025bf6ffc.png)  
 #### <span style="color:red">Owner only</span>
-* shutdown: Shut the bot down,,,  
-Image here  
+* shutdown: Shut the bot down...  
+![image](https://user-images.githubusercontent.com/34113239/173182052-fa28ff6a-8557-4fbb-aa4f-12b39ca6ae4d.png)  
 <span style="color:red">Only bot's author can use it.</span>  
 <span style="color:red">**It's very important!!!**</span>
 #### Add yourself to queue
 **Please make sure you <span style="color:red">already</span> in the stage channel**  
 Just mention the bot in the channel which trigger `start` command.  
-Image here  
+Then you'll get this message.  
+![image](https://user-images.githubusercontent.com/34113239/173182035-cdd2c99f-fb56-4c23-bfea-987d385cbf01.png)  
 If you try to mention in other channel will get this message.  
-Image here  
+![image](https://user-images.githubusercontent.com/34113239/173181998-80c11766-8346-40b6-9611-36c427222016.png)  
 If you already in the queue will get this message.  
-Image here  
+![image](https://user-images.githubusercontent.com/34113239/173182009-595b3081-0daf-4772-a368-a5fce037a145.png)  
 #### What will happened when is your turn
 You'll got this notification.  
 ![image](https://user-images.githubusercontent.com/34113239/173181873-f28a5241-b672-46de-b455-9f809be4f9c2.png)  
