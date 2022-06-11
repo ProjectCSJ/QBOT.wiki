@@ -32,7 +32,6 @@ WHen your command execute success will got this message.
 Image here  
 <span style="color:red">Only bot's author can use it.</span>  
 <span style="color:red">**It's very important!!!**</span>
-
 #### Add yourself to queue
 **Please make sure you <span style="color:red">already</span> in the stage channel**  
 Just mention the bot in the channel which trigger `start` command.  
@@ -41,27 +40,28 @@ If you try to mention in other channel will get this message.
 Image here  
 If you already in the queue will get this message.  
 Image here  
-
 #### What will happened when is your turn
-Docs coming soon
+You'll got this notification.  
+![image](https://user-images.githubusercontent.com/34113239/173181873-f28a5241-b672-46de-b455-9f809be4f9c2.png)  
+Just press `Accept` button then system will put you to speakers.
 #### How swap system do
 Swap system have two part,`swap command` and `confirm interaction`.  
 When you using swap command, system will send a direct message to someone you ask.  
-Picture Here  
+![image](https://user-images.githubusercontent.com/34113239/173181587-c2486824-34a3-4190-b7ed-bf6a7a94c549.png)  
+Careful. If you get swap request only have **5 second** to make choice, if don't make any choice will skip this request.  
 And than him/her will make a confirm interaction.  
 When get yes, bot will reply you on direct message like this.  
-Picture Here  
+![image](https://user-images.githubusercontent.com/34113239/173181709-6435a6c4-a8fc-4a0d-9728-859615ec63f5.png)  
 Then system will swap your order.  
-Picture Here    
 When get no, bot will reply you on direct message like this.  
-Picture Here  
+![image](https://user-images.githubusercontent.com/34113239/173181727-75a52389-72c6-406d-8f56-f887d75af92a.png)  
 #### How to switch to next one
 When you finish your singing just press `Next one button` in queue list thread.  
-Picture Here  
+![image](https://user-images.githubusercontent.com/34113239/173181824-b6db75f9-1ab7-4d5d-9108-edcac157929d.png)  
 Then system will set your place into audience.
 #### How to leave the queue
 If you wanna leave the queue the most important is not your turn.  
 When is your turn... Sorry but you must sing.  
 If not your turn you can use `Remove From Queue button`,  
-Picture Here  
+![image](https://user-images.githubusercontent.com/34113239/173181838-01f04567-2c5a-49cc-9347-c72ddc02e520.png)  
 Then system will remove your order in queue.
