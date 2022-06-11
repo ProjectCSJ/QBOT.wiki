@@ -25,7 +25,8 @@ If try to swap yourself will get this message.
 If try to swap with someone who is singing will get this message.  
 ![image](https://user-images.githubusercontent.com/34113239/173028480-5d681a3e-2109-4801-b6e9-71bd567bac88.png)  
 If try to swap with someone who not in the queue will get this message.  
-WHen your command execute success will got this message.  
+![image](https://user-images.githubusercontent.com/34113239/173182195-d9042dad-b49a-4c27-8f7b-a5d9bd4a371c.png)  
+When your command execute success will got this message.  
 ![image](https://user-images.githubusercontent.com/34113239/173179388-6c08aafb-ef4a-494a-a590-15f025bf6ffc.png)  
 #### <span style="color:red">Owner only</span>
 * shutdown: Shut the bot down...  
